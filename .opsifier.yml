@@ -1,0 +1,20 @@
+version: 1
+roots:
+  - directory: "."
+    manager: npm
+tests:
+  - npm test
+checks:
+  pages:
+    - path: /
+      status: 200
+      title: true
+      h1: true
+  timeoutMs: 10000
+  certificateDays: 14
+  cache: no-cache
+build:
+  kind: docker
+  dockerfile: Dockerfile
+  tag: "release-{sha}"
+minimum: []
