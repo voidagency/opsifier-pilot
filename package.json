@@ -3,5 +3,5 @@
   "private": true,
   "version": "1.0.0",
   "scripts": { "test": "node test.cjs" },
-  "dependencies": { "semver": "7.6.2" }
+  "dependencies": { "semver": "7.6.3" }
 }
